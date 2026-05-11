@@ -1,0 +1,12 @@
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+scikit-learn==1.7.0
+xgboost==3.0.2
+optuna==4.3.0
+joblib==1.2.0
+shap==0.47.2
+matplotlib==3.7.3
+pymatgen==2024.3.1
+matminer==0.9.3
+openpyxl==3.0.10
