@@ -28,7 +28,8 @@ The workflow covers descriptor generation, feature selection, SHAP-assisted feat
 
 ## Data Availability
 
-The full dataset will be provided through a DOI after publication. The raw data file is not included in this repository.
+The full dataset is available through the idUS repository: https://doi.org/10.12795/11441/186086. The raw data file is not included in this repository.
+
 
 Expected raw input:
 
@@ -174,7 +175,7 @@ figures/shap_examples/
 figures/shap_examples_vector/
 ```
 
-Some final manuscript figures were prepared and optimized in Origin using the exported CSV files. The Python figures are included as default examples for quick inspection.
+The Python figures are included as default examples for quick inspection.
 
 ## Final Model Inputs
 
