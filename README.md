@@ -26,9 +26,11 @@ The workflow covers descriptor generation, feature selection, SHAP-assisted feat
 └─ .gitignore
 ```
 
-## Data Availability
+## Data and Code Availability
 
-The full dataset is available through the idUS repository: https://doi.org/10.12795/11441/186086. The raw data file is not included in this repository.
+The curated dataset used in this study is available through the idUS repository: https://doi.org/10.12795/11441/186086. The raw data file is not included in this repository.
+
+This software release is archived in idUS at: https://doi.org/10.12795/11441/186089.
 
 
 Expected raw input:
@@ -204,6 +206,20 @@ delta_E
 delta_V_ratio
 E_f(eV)_hex
 E_f(eV)_ort
+```
+
+## Citation
+
+If you use this code, please cite:
+
+```text
+Cui, Z.; Romero-Muniz, C.; Law, J. Y.; Franco Garcia, V. Software for DFT-based machine learning and SHAP analysis of MM'X alloys. idUS. https://doi.org/10.12795/11441/186089 (2026).
+```
+
+The associated dataset is available at:
+
+```text
+Cui, Z.; Romero-Muniz, C.; Law, J. Y.; Franco Garcia, V. Curated dataset of 470 MM'X alloy compositions and DFT-related properties. idUS. https://doi.org/10.12795/11441/186086 (2026).
 ```
 
 ## Notes
