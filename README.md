@@ -213,6 +213,10 @@ E_f(eV)_ort
 If you use this code, please cite:
 
 ```text
+Cui, Z., Romero-Muñiz, C., Law, J.Y. et al. DFT-based machine-learning for the rational design of magnetocaloric high-entropy alloys. Nat Commun (2026). https://doi.org/10.1038/s41467-026-77123-w.
+```
+
+```text
 Cui, Z.; Romero-Muniz, C.; Law, J. Y.; Franco Garcia, V. Software for DFT-based machine learning and SHAP analysis of MM'X alloys. idUS. https://doi.org/10.12795/11441/186089 (2026).
 ```
 
